@@ -1,6 +1,6 @@
 ---
 title: "African Wildlife Survey for a bird club in Botswana"
-subtitle: "An offline field guide in English and Setswana with timed surveys for club members"
+subtitle: "An offline field guide with timed surveys for club members"
 date: 2026-12-14
 categories: [General]
 tags: [african-wildlife-survey, wildlife, citizen-science]
@@ -18,7 +18,7 @@ Some locations need more care than others. The nest of a vulture or a Pel's Fish
 
 ## The field guide
 
-The guide covers 466 species of birds, mammals, reptiles and insects, with 109 of the birds added specifically for the panhandle. English and Setswana appear side by side, and there is a photo quiz and a call quiz that a club or a school can use at a meeting.
+The guide covers 466 species of birds, mammals, reptiles and insects, with 109 of the birds added specifically for the panhandle. Much of the guide is also available in Setswana, and there is a photo quiz and a call quiz that a club or a school can use at a meeting.
 
 ## Keeping the download small
 
