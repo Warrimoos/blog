@@ -5,14 +5,6 @@ layout: default
 <article class="post" itemscope itemtype="http://schema.org/BlogPosting">
   <header class="post-header">
     <div class="container--narrow">
-      {% if page.categories.size > 0 %}
-      <div class="post-card-categories" style="justify-content:center" data-reveal>
-        {% for cat in page.categories %}
-        <a href="{{ '/categories' | relative_url }}#{{ cat | slugify }}" class="category-badge">{{ cat }}</a>
-        {% endfor %}
-      </div>
-      {% endif %}
-
       <h1 class="post-title" itemprop="headline" data-reveal>{{ page.title }}</h1>
 
       {% if page.subtitle %}
@@ -26,6 +18,10 @@ layout: default
         <span class="meta-sep">&middot;</span>
         <span class="reading-time">{% assign words = page.content | number_of_words %}{% if words < 250 %}1{% else %}{{ words | divided_by: 250 }}{% endif %} min read</span>
       </div>
+
+      {% if page.categories.size > 0 %}
+      <p class="post-filed" data-reveal>Filed under {% for cat in page.categories %}<a href="{{ '/categories' | relative_url }}#{{ cat | slugify }}">{{ cat }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+      {% endif %}
     </div>
     <div class="post-header__foam" aria-hidden="true">
       {% include foam-wave.html %}
