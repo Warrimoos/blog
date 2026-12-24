@@ -22,4 +22,4 @@ The home screen shows what is likely in your region this month, based on the mon
 
 Most of the species have a short field note with a link to its source. Where a source was vague, or turned out to be describing a different species, the note was cut back or left out, and about one species in eight still has none.
 
-The app itself is only a few megabytes. The photos, maps and calls come as separate downloads for each state, since very few people need Tasmania and the Top End on the same phone. It is listed with the other wildlife apps on the [apps page](https://warrimoo.net/#wildlife).
+The app itself is only a few megabytes. The photos, maps and calls come as separate downloads for each state, since very few people need Tasmania and the Top End on the same phone. There are screenshots on the [Warrimoo Wildlife page](https://warrimoo.net/apps/warrimoo-wildlife.html).

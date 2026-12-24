@@ -24,4 +24,4 @@ The guide covers 466 species of birds, mammals, reptiles and insects, with 109 o
 
 Photos and bird calls take up a lot of room, and mobile data is expensive. The app itself is a little over 20 megabytes and comes with one photo of every bird. The remaining photos and the calls are separate packs that can be downloaded over WiFi. A pack is an ordinary file, so one member can download it and pass it to the others phone to phone.
 
-It is free, and it is on its way to Google Play. In the meantime there is [a page about the app and its packs](https://warrimoo.net/wildlife-survey-packs/).
+It is free, and it is on its way to Google Play. In the meantime there are screenshots on the [African Wildlife Survey page](https://warrimoo.net/apps/african-wildlife-survey.html) and guides on [the page for its packs](https://warrimoo.net/wildlife-survey-packs/).
