@@ -14,7 +14,7 @@ Warrimoo is an Aboriginal word meaning "eagles nearby", which is why there is an
 
 ## The apps
 
-Two apps are on Google Play: [TreatMyPet2](https://warrimoo.net/apps/treatmypet.html), a medication and care tracker for dogs and cats, and [Treat the Babs](https://warrimoo.net/apps/treatbabs.html), a large-text medication reminder for elderly family members. The others were built for our own use and include wildlife field guides, a travel planner, a notes app, a voice recorder for a watch and a label printing tool. All of them are listed on the [apps page](https://warrimoo.net/#apps).
+Two apps are on Google Play: [TreatMyPet2](https://warrimoo.net/apps/treatmypet.html), a medication and care tracker for dogs and cats, and [Treat the Babs](https://warrimoo.net/apps/treatbabs.html), a large-text medication reminder for elderly family members. African Wildlife Survey and Warrimoo Wildlife are on their way to the app stores. The others were built for our own use and include wildlife field guides, a travel planner, a notes app, a voice recorder for a watch and a label printing tool. All of them are listed on the [apps page](https://warrimoo.net/#apps).
 
 ## Contact
 

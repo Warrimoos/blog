@@ -24,4 +24,6 @@ What didn't survive was harder to spot: about thirty small screens, toggles and 
 
 If you're sitting on a version one that fights you every time you touch it, I can report from the other side that the rewrite is not always a trap. Sometimes it's just the renovation the house needed. You do have to be honest about which walls were actually holding the roof up.
 
-[TreatMyPet2](https://warrimoo.net/apps/treatmypet.html) is in development now, Android first. The name keeps the "2" as a small monument to the lesson.
+The name keeps the "2" as a small monument to the lesson.
+
+Updated December 2026: [TreatMyPet2](https://warrimoo.net/apps/treatmypet.html) is now on Google Play, with an iPhone version to follow, and there is a [newer post](/veterinary/2026/12/treatmypet2/) about what it does.
