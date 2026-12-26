@@ -5,6 +5,7 @@ Working list for the blog. Excluded from the built site via `_config.yml`.
 ## Content
 
 - [ ] Three posts were taken down on 24 Dec 2026 and moved to `_drafts/`. Move them back to `_posts/` only if they are wanted again, after a rewrite.
+- [ ] "First aid with no bars" moved to `_drafts/` on 26 Dec 2026 because TreatMyPet2 no longer includes the guides. Bring it back if the feature returns.
 - [ ] Decide whether the blog contact stays appdev@warrimoo.net or unifies on support@warrimoo.net (the site uses support@).
 - [ ] The June post "Android first, iPhone when the Mac arrives" may now be out of date (there is a Mac on the desk). Worth a follow-up post when the first iOS build ships.
 - [ ] Post header images: `post.image` front matter is already supported by the post cards but unused. og/social images would also improve how shared posts look (jekyll-seo-tag picks them up).
@@ -14,7 +15,7 @@ Working list for the blog. Excluded from the built site via `_config.yml`.
 
 ## Mechanics
 
-- [ ] Look over pagination pages 2 and 3 on the live site (25 posts at 8 per page, never visually checked past page 1).
+- [ ] Look over pagination pages 2 and 3 on the live site (24 posts at 8 per page, never visually checked past page 1).
 - [ ] Local builds: no Ruby on the dev machine, so the blog cannot be previewed locally. Install Ruby and Bundler (or a docker jekyll image) if post layout iteration gets slow.
 - [ ] Categories and tags pages: fine today. Re-check if a post ever uses a category outside AI, Engineering, Veterinary and General.
 
