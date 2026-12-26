@@ -18,7 +18,7 @@ Not from zero, to be fair. I'd built a small first-aid app earlier and its bones
 
 Some numbers that came out of those arguments. Five pets, maximum. If you have six pets you are running a shelter and you deserve proper software, not my app. One Today screen that answers the only question that matters at 7am, which is "who gets what, and have they had it". Refill tracking made the cut because running out of a heart tablet on a Sunday is a genuinely bad time. A carbon tracker made the cut because I find it interesting, and it's my app.
 
-The seizure diary stayed. The health charts stayed. The first-aid guides stayed, because the whole point of them is that they work in a paddock with no reception.
+The seizure diary stayed. The health charts stayed.
 
 What didn't survive was harder to spot: about thirty small screens, toggles and "flexible options" that let you configure your way into a mess. Nobody asked where they went.
 

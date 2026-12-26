@@ -24,6 +24,4 @@ Weight, appetite, mobility, glucose and quality of life can all be recorded and 
 
 The seizure diary was made to be used while a seizure is happening, when nobody is in a state to fill in a form. An episode can be logged quickly and the diary reviewed later. The pattern over weeks is what helps your vet to judge how well the treatment is working, and the diary can go into the report you bring to the clinic.
 
-First-aid guides for common emergencies are stored in the app, so they open without reception. They are there to help on the way to a vet and are not a replacement for one.
-
 The screenshots and the store link are on the [TreatMyPet2 page](https://warrimoo.net/apps/treatmypet.html), and questions or feature requests can go to support@warrimoo.net.
